@@ -14,3 +14,17 @@ If you have Xchecklist installed and used my clist.txt it will also open the 1st
 This window will show up whenever you start FlyWithLua and the Lua scripts reload. Should it be closed by you can call it up again by using a FlyWithLua macro or a command that you assign to a button or key:
 
 ![layoutwindows](https://github.com/prokopiu/kpcrew/blob/main/documentation/xp11menus.png)
+
+You can also restart KPCrew from scratch by using the **KPCrew Re-Start** macro. All the macros are also available as commands for programming. To reopen the main window use **KPCrew Window Open**.
+
+![commands](https://github.com/prokopiu/kpcrew/blob/main/documentation/xp11commands.PNG)
+
+This is what the commands/macros do:
+* **KPCrew Information Window/Flight Info Open/@**: Opens the information window.
+* **KPCrew Master Button/M**: Master button, starts procedures and progresses through the steps.
+* **KPCrew Next Button/>**: Selects the next procedure
+* **KPCrew Previous Button/<**: Selects the previous procedure
+* **KPCrew Secondary Button/S**: At the moment only stops a running procedure
+* **KPCrew Departure Window/Departure Briefing**: Opens the form for departure information
+* **KPCrew Approach Window/Approach Briefing**: Opens the form for arrival information
+
