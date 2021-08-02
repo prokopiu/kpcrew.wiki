@@ -15,5 +15,3 @@ Will there be other aircraft? Yes, now it also contains the FJS B737-200 and I p
 KPCrew went through several iterations, initially I called it Zibocrew. The initial concept was clunky and inflexible. I think I now have a good enough concept to easily extend the scripts. I even have now background events. As it is with Lua, you can see all that I did but when you change code you are on your own – I will not have the time to support this or hold hands with the installation. This is one of the reasons why I hesitate to release this publicly.
 
 I am also working on a way to make the checklists more intelligent. At the moment, using the Easy mode will set all checklist items correctly and tick the box for you. In the future and when using manual mode, the checklist will pause at certain steps until you have corrected the item.
-
-[Installation](https://github.com/prokopiu/kpcrew/wiki/Installation)
