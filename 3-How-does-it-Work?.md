@@ -36,3 +36,6 @@ A procedure shown in the let display can be started with the master button like 
 ![main_window](https://github.com/prokopiu/kpcrew/blob/main/documentation/main_window.png)
 
 Once started it will run through automatically unless a user interaction is required. In the following screenshot you will be asked to confirm that you have done the CDU Preflight (programmed the FMS/FMC/FMGS). The procedure will wait until you confirm with the Master button.
+
+
+... TBC
