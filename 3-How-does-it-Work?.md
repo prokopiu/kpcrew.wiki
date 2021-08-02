@@ -28,3 +28,11 @@ This is what the commands/macros do:
 * **KPCrew Departure Window/Departure Briefing**: Opens the form for departure information
 * **KPCrew Approach Window/Approach Briefing**: Opens the form for arrival information
 
+## The Master Button (M)
+This button is what you will use most. You should program yourself a convenient button or key in X-Plane as you will press the master button for every interactive step and also to start a procedure.
+
+A procedure shown in the let display can be started with the master button like 1 COLD & DARK – OPTIONAL as shown in this sample:
+
+![main_window](https://github.com/prokopiu/kpcrew/blob/main/documentation/main_window.png)
+
+Once started it will run through automatically unless a user interaction is required. In the following screenshot you will be asked to confirm that you have done the CDU Preflight (programmed the FMS/FMC/FMGS). The procedure will wait until you confirm with the Master button.
