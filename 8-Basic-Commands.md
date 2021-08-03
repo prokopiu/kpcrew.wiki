@@ -1,18 +1,20 @@
-create_command("kp/xsp/beacon_lights_switch_on",	"B738X Beacon Lights On",	"xsp_beaconlights_on()", "", "")
-create_command("kp/xsp/beacon_lights_switch_off",	"B738X Beacon Lights Off",	"xsp_beaconlights_off()", "", "")
-create_command("kp/xsp/dome_lights_switch_on",		"B738X Dome Lights On",		"xsp_domelight_on()", "", "")
-create_command("kp/xsp/dome_lights_switch_off",		"B738X Dome Lights Off",	"xsp_domelight_off()", "", "")
-create_command("kp/xsp/nav_lights_switch_on",		"B738X Position Lights On",	"xsp_navlight_on()", "", "")
-create_command("kp/xsp/nav_lights_switch_off",		"B738X Position Lights Off","xsp_navlight_off()", "", "")
-create_command("kp/xsp/strobe_lights_switch_on",	"B738X Strobe Lights On",	"xsp_strobelight_on()", "", "")
-create_command("kp/xsp/strobe_lights_switch_off",	"B738X Strobe Lights Off",	"xsp_strobelight_off()", "", "")
-create_command("kp/xsp/taxi_lights_switch_on",		"B738X Taxi Lights On",		"xsp_taxilights_on()", "", "")
-create_command("kp/xsp/taxi_lights_switch_off",		"B738X Taxi Lights Off",	"xsp_taxilights_off()", "", "")
-create_command("kp/xsp/landing_lights_switch_on",	"B738X Landing Lights On",	"xsp_landinglights_on()", "", "")
-create_command("kp/xsp/landing_lights_switch_off",	"B738X Landing Lights Off",	"xsp_landinglights_off()", "", "")
-create_command("kp/xsp/wing_lights_switch_on",		"B738X Wing Lights On",		"xsp_winglights_on()", "", "")
-create_command("kp/xsp/wing_lights_switch_off",		"B738X Wing Lights Off",	"xsp_winglights_off()", "", "")
-create_command("kp/xsp/logo_lights_switch_on",		"B738X Logo Lights On",		"xsp_logolights_on()", "", "")
-create_command("kp/xsp/logo_lights_switch_off",		"B738X Logo Lights Off",	"xsp_logolights_off()", "", "")
-create_command("kp/xsp/toggle_both_fd",				"B738X Toggle Both FD",		"xsp_toggle_fd_both()", "", "")
-create_command("kp/xsp/toggle_both_std",			"B738X Toggle Both STD",	"xsp_toggle_std_both()", "", "")
+I implemented a set of basic commands with every aurcraft module. They have always the same code and perform the same function. You can use it to set buttons on your hardware (such as the Honeycomb yoke):
+
+* **kp/xsp/beacon_lights_switch_on**: Beacon Lights On
+* **kp/xsp/beacon_lights_switch_off**: Beacon Lights Off
+* **kp/xsp/dome_lights_switch_on**: 	Dome Lights On
+* **kp/xsp/dome_lights_switch_off**: 	Dome Lights Off
+* **kp/xsp/nav_lights_switch_on**: 	Position Lights On
+* **kp/xsp/nav_lights_switch_off**: 	Position Lights Off
+* **kp/xsp/strobe_lights_switch_on**: Strobe Lights On
+* **kp/xsp/strobe_lights_switch_off**: Strobe Lights Off
+* **kp/xsp/taxi_lights_switch_on**: 	Taxi Lights On
+* **kp/xsp/taxi_lights_switch_off**: 	Taxi Lights Off
+* **kp/xsp/landing_lights_switch_on**: Landing Lights On
+* **kp/xsp/landing_lights_switch_off**: Landing Lights Off
+* **kp/xsp/wing_lights_switch_on**: 	Wing Lights On
+* **kp/xsp/wing_lights_switch_off**: 	Wing Lights Off
+* **kp/xsp/logo_lights_switch_on**: 	Logo Lights On
+* **kp/xsp/logo_lights_switch_off**: 	Logo Lights Off
+* **kp/xsp/toggle_both_fd**: 			Toggle Both FD
+* **kp/xsp/toggle_both_std**: 		Toggle Both STD
