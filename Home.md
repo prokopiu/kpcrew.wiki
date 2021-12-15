@@ -1,6 +1,6 @@
 # KPCrew v2 Virtual FO (X-Plane 11, FlyWithLua)
-Version 2.1.0.1, 07.2021
-![titelimage](https://github.com/prokopiu/kpcrew/blob/main/documentation/titleimage.png)
+Version 2.2.x in development
+
 ## Introduction
 Coming from the FSX/P3D world I know the FS2Crew products which I had for all payware aircraft if available. I always wished that I could get something like that for X-Plane. FlyWithLua turned out to be a great programming environment for X-Plane and I decided to try replicating something like FS2Crew for the Zibo B738. Why the Zibo? Because it is the most accessible and function-rich freeware aircraft in X-Plane and I love the Boeing 737s.
 
