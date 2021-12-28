@@ -62,3 +62,29 @@ Each aircraft module will implement a standardized set of commands that will per
 | kp/xsp/autopilot/at_tgl			 | Toggle A/T					 |  |
 | kp/xsp/autopilot/at_arm			 | Arm A/T						 |  |
 | kp/xsp/autopilot/at_off			 | A/T OFF						 |  |
+
+## Honeycomb Alpha & Bravo Integration
+All modules also integrate with the Honeycomb yoke and throttle unit.
+There are some special commands for the Honeycomb integration:
+
+| XP11 Command | Command Description | Remarks |
+| :-- | :-- | :-- 
+| kp/xsp/bravo_mode_alt | Bravo AP Mode ALT | Switches to ALT mode on the Bravo selector |
+| kp/xsp/bravo_mode_vs | Bravo AP Mode VS | Switches to VS mode on the Bravo selector |
+| kp/xsp/bravo_mode_hdg | Bravo AP Mode HDG | Switches to HDG mode on the Bravo selector |
+| kp/xsp/bravo_mode_crs | Bravo AP Mode CRS | Switches to CRS mode on the Bravo selector |
+| kp/xsp/bravo_mode_ias | Bravo AP Mode IAS | Switches to IAS mode on the Bravo selector |
+| kp/xsp/bravo_knob_up | Bravo AP Knob Up | Generic Up/Increase turn knob right |
+| kp/xsp/bravo_knob_dn | Bravo AP Knob Down | Generic Up/Increase turn knob left |
+| kp/xsp/bravo_layer_multi | Bravo Layer MULTI | Switch to KPCrew's special multipurpose mode |
+| kp/xsp/bravo_layer_ap | Bravo Layer A/P | Switch to A/P mode for A/P panel part of Bravo |
+| kp/xsp/bravo_fine | Bravo Fine | Switch to fine increase/decrease for up/down |
+| kp/xsp/bravo_coarse | Bravo Coarse | Switch to coarse increase/decrease for up/down |
+| kp/xsp/bravo_button_hdg | Bravo HDG Button | A/P Heading mode |
+| kp/xsp/bravo_button_nav | Bravo NAV Button | A/P Navigation mode |
+| kp/xsp/bravo_button_apr | Bravo APR Button | A/P Approach mode |
+| kp/xsp/bravo_button_rev | Bravo REV Button | A/P Reverse Appoach mode (not used) |
+| kp/xsp/bravo_button_alt | Bravo ALT Button | A/P Altitude mode |
+| kp/xsp/bravo_button_vsp | Bravo VSP Button | A/P Vertical Speed mode |
+| kp/xsp/bravo_button_ias | Bravo IAS Button | A/P Indicated Airspeed mode |
+| kp/xsp/bravo_button_ap | Bravo Autopilot Button | A/P Engage/disengage Autopilot button |
