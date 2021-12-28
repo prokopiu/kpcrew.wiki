@@ -12,3 +12,17 @@ The information area shows information about the aircraft, the position, weights
 Below are the various sections to configure the flight or KPCrew. You can open and close each section.
 
 Finally you can save the current state of all fields above in its own config file (name is in the name field). This allows to save and load any pre-existing configuration. You can find these files in the FlyWithLua modules folder.
+
+## Configuring KPCrew
+
+![Basic Flight Information Window](https://github.com/prokopiu/kpcrew/blob/main/documentation/images/configuration.PNG)
+
+ - **A/P Initial Heading**: will set the heading of the autopilot initially on startup
+ - **A/P Initial Speed**: will set the speed selector initially on startup
+ - **A/P Initial Altitude**: will set the altitude of the autopilot initially on startup
+ - **Default Transition**: The default transition altitude to be set initially. Use 5000 for Germany, 18000 for US etc...
+ - **Barometer Setting**: Switch aircraft altimeters to inHG or HPa depending on where you fly
+ - **Initial Power-Up**: Turn on Power depending on this setting - GPU initially and later APU or APU from the start
+ - **Minimums**: Switch the minimums/DH/DA of the aircraft to RADIO (Decision Height) or BARO (Decision Altiude)
+ - **Weight Units**: Display all weights in KG or LBS depending on this setting
+ - **Eays use**: EASY lets the virtual copilot do all the settings for you in the checklists, MANUAL has you perform the steps.
