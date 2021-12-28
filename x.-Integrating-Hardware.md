@@ -2,7 +2,7 @@
 Each aircraft module will implement a standardized set of commands that will perform the same functionality (if available from the addon) and make it usable by assigning to keyboard shortcuts or hardware buttons/knobs.
 
 | XP11 Command | Command Description | Remarks |
-| :-- | :-- | :-- 
+| :-- | :-- | :-- |
 | kp/xsp/lights/beacon_switch_on | Anti-Collision Lights On | Turn all anti-collision lights or beacons on |
 | kp/xsp/lights/beacon_switch_off | Anti-Collision Lights Off | Turn all anti-collision lights or beacons off |
 | kp/xsp/lights/beacon_switch_tgl | Anti-Collision Lights Toggle | Toggle state of all anti-collision lights or beacons |
@@ -88,3 +88,7 @@ There are some special commands for the Honeycomb integration:
 | kp/xsp/bravo_button_vsp | Bravo VSP Button | A/P Vertical Speed mode |
 | kp/xsp/bravo_button_ias | Bravo IAS Button | A/P Indicated Airspeed mode |
 | kp/xsp/bravo_button_ap | Bravo Autopilot Button | A/P Engage/disengage Autopilot button |
+
+Each aircraft module implements a function that will light the annunciators and other lights on the Bravo Throttle unit. The exact assignments of the lights depends on the respective aircraft addon.
+
+To use this functionality use the Honeycomb Configurator for X-Plane 11 and load the two profiles provided under the Aircraft folder. You also need to add the Honeycomb AFC plugin in XP...\Resources\plugins folder. Also create a new joystick profile for the aircraft addon which only assigns axes to the Alpha or Bravo.
