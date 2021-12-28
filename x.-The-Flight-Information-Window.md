@@ -26,3 +26,20 @@ Finally you can save the current state of all fields above in its own config fil
  - **Minimums**: Switch the minimums/DH/DA of the aircraft to RADIO (Decision Height) or BARO (Decision Altiude)
  - **Weight Units**: Display all weights in KG or LBS depending on this setting
  - **Eays use**: EASY lets the virtual copilot do all the settings for you in the checklists, MANUAL has you perform the steps.
+
+## Setting Flight Parameters
+
+![Flight Information](https://github.com/prokopiu/kpcrew/blob/main/documentation/images/FlightInformation.PNG)
+
+ - **Callsign**: Callsign for this flight
+ - **Origin**: ICAO code of departure airport
+ - **Destination**: ICAO code of arrival airport
+ - **Cruise Altitude FL**: Cruise flight level
+ - **T/O Fuel**: Fuel to be loaded (no units) - only information at this time
+ - **[P] OFF BLOCK**: Off block time, press [P] to set to current time (will be set automatically during flight) from pushback
+ - **[O] ON BLOCK**: On block time, press [O] to set to current time (will be set automatically during flight)
+ - **[T] TAKEOFF**: Takeoff time, press [T] to set to current time (will be set automatically during flight)
+ - **[L] LANDED**: Landing time, press [L] to set to current time (will be set automatically during flight)
+ - **[ET START/STOP] ELAPSED**: Elapsed time, use button to start/stop the counter, [ET RESET] to set to 00:00
+ - **[NEW FLIGHT]**: Clear all flight related fields and reset before starting a new flight
+
