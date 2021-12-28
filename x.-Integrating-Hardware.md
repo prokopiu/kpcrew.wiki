@@ -6,39 +6,39 @@ Each aircraft module will implement a standardized set of commands that will per
 | kp/xsp/lights/beacon_switch_on | Anti-Collision Lights On | Turn all anti-collision lights or beacons on |
 | kp/xsp/lights/beacon_switch_off | Anti-Collision Lights Off | Turn all anti-collision lights or beacons off |
 | kp/xsp/lights/beacon_switch_tgl | Anti-Collision Lights Toggle | Toggle state of all anti-collision lights or beacons |
-| kp/xsp/lights/dome_switch_on	 | Dome Lights On				 |  |
+| kp/xsp/lights/dome_switch_on	 | Dome Lights On |  |
 | kp/xsp/lights/dome_switch_off	 | Dome Lights Off				 |  |
 | kp/xsp/lights/dome_switch_tgl	 | Dome Lights Toggle			 |  |
 | kp/xsp/lights/nav_switch_on		 | Position Lights On			 |  |
 | kp/xsp/lights/nav_switch_off	 | Position Lights Off			 |  |
-| kp/xsp/lights/nav_switch_off	 | Position Lights Toggle inop	 |  |
+| kp/xsp/lights/nav_switch_off	 | Position Lights Toggle inop	 | there is no toggle possible in the Zibo |
 | kp/xsp/lights/strobe_switch_on	 | Strobe Lights On			 |  |
 | kp/xsp/lights/strobe_switch_off | Strobe Lights Off			 |  |
-| kp/xsp/lights/strobe_switch_tgl | Strobe Lights Toggle inop	 |  |
+| kp/xsp/lights/strobe_switch_tgl | Strobe Lights Toggle inop	 | there is no toggle possible in the Zibo |
 | kp/xsp/lights/taxi_switch_on	 | Taxi Lights On				 |  |
 | kp/xsp/lights/taxi_switch_off	 | Taxi Lights Off				 |  |
 | kp/xsp/lights/taxi_switch_tgl	 | Taxi Lights Toggle			 |  |
 | kp/xsp/lights/landing_switch_on | Landing Lights On			 |  |
 | kp/xsp/lights/landing_switch_off | Landing Lights Off			 |  |
-| kp/xsp/lights/landing_switch_tgl | Landing Lights Toggle inop	 |  |
+| kp/xsp/lights/landing_switch_tgl | Landing Lights Toggle inop	 | there is no toggle possible in the Zibo |
 | kp/xsp/lights/wing_switch_on	 | Wing Lights On				 |  |
 | kp/xsp/lights/wing_switch_off	 | Wing Lights Off				 |  |
-| kp/xsp/lights/wing_switch_tgl	 | Wing Lights Toggle inop		 |  |
+| kp/xsp/lights/wing_switch_tgl	 | Wing Lights Toggle inop		 | there is no toggle possible in the Zibo |
 | kp/xsp/lights/wheel_switch_on	 | Wheel Lights On				 |  |
 | kp/xsp/lights/wheel_switch_off	 | Wheel Lights Off			 |  |
-| kp/xsp/lights/wheel_switch_tgl	 | Wheel Lights Toggle inop	 |  |
+| kp/xsp/lights/wheel_switch_tgl	 | Wheel Lights Toggle inop	 | there is no toggle possible in the Zibo |
 | kp/xsp/lights/logo_switch_on	 | Logo Lights On				 |  |
 | kp/xsp/lights/logo_switch_off	 | Logo Lights Off				 |  |
 | kp/xsp/lights/logo_switch_tgl	 | Logo Lights Toggle			 |  |
 | kp/xsp/lights/rwyto_switch_on	 | Runway Lights On			 |  |
-| kp/xsp/lights/rwyto_switch_off	 | Runway Lights Off			 |  |
-| kp/xsp/lights/rwyto_switch_tgl	 | Runway Lights Toggle		 |  |
+| kp/xsp/lights/rwyto_switch_off | Runway Lights Off			 |  |
+| kp/xsp/lights/rwyto_switch_tgl | Runway Lights Toggle		 |  |
 | kp/xsp/systems/parking_brake_on | Parking Brake On			 |  |
 | kp/xsp/systems/parking_brake_off | Parking Brake Off			 |  |
 | kp/xsp/systems/parking_brake_tgl | Parking Brake Toggle		 |  |
-| kp/xsp/systems/gears_up			 | Gears Up					 |  |
-| kp/xsp/systems/gears_down		 | Gears Down					 |  |
-| kp/xsp/systems/gears_off		 | Gears OFF					 |  |
+| kp/xsp/systems/gears_up | Gears Up					 |  |
+| kp/xsp/systems/gears_down | Gears Down |  |
+| kp/xsp/systems/gears_off		 | Gears OFF | Only with some Boeing aircraft (737) |
 | kp/xsp/systems/all_alt_std		 | ALTS STD/QNH toggle			 |  |
 | kp/xsp/systems/baro_mode_tgl	 | Baro inch/mb toggle			 |  |
 | kp/xsp/systems/all_baro_down	 | All baro down				 |  |
