@@ -43,3 +43,25 @@ Finally you can save the current state of all fields above in its own config fil
  - **[ET START/STOP] ELAPSED**: Elapsed time, use button to start/stop the counter, [ET RESET] to set to 00:00
  - **[NEW FLIGHT]**: Clear all flight related fields and reset before starting a new flight
 
+## Departure/ATC Clearance Section
+
+This section allows to capture ATC Clearance and departure information.
+
+![Departure Clearance](https://github.com/prokopiu/kpcrew/blob/main/documentation/images/fi_dep_atc_clrnc.PNG)
+
+ - **ATIS Information**: Letter of received ATIS
+ - **[Delivery:]**: Frequency of Clearance Delivery (press button to set COM1)
+ - **Departure Type**: List of types **SID; VECTORS; TRACKING**
+ - **Via**: Departure via **SID name** or other instruction
+ - **Transition**: Name of transition waypoint if applicable
+ - **NADP**: Noise Abatement Departure Procedure **NOT REQUIRED; SEE SID**
+ - **First Altitude ft**: Initial altitude in feet
+ - **Cruise Altitude FL**: Cruise Flight Level
+ - **Runway**: Departure runway designation
+ - **Runway Condition**: **DRY; WET; CONTAMINATED** (contaminated means snow etc...)
+ - **XPDR**: Transponder code as given by ATC
+ - **[Departure:]**: Departure frequency (press button to set in COM1)
+ - **Transition Altitude**: Transition altitude from charts (or ATC?)
+ - **Initial Heading**: Initial heading to be set for autopilot
+ - **Departure Notes**: Write notes in field which gets displayed below. We do not have newline in fields yet.
+
