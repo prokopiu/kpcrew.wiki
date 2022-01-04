@@ -65,3 +65,17 @@ This section allows to capture ATC Clearance and departure information.
  - **Initial Heading**: Initial heading to be set for autopilot
  - **Departure Notes**: Write notes in field which gets displayed below. We do not have newline in fields yet.
 
+## Taxi Briefing Section
+
+This section collects information about the pushback and taxiing.
+
+![Taxi Briefing](https://github.com/prokopiu/kpcrew/blob/main/documentation/images/fi_taxi_brief.PNG)
+
+ - **[Ground]**: Frequency of Ground controller (press button to set COM1)
+ - **[Tower]**: Frequency of Tower controller (press button to set COM1)
+ - **Parking Stand**: Designation of the parking position
+ - **Gate/Stand**: Type of parking position **GATE (PUSH); STAND (PUSH); STAND (NO PUSH)**
+ - **Push Direction**: **NO PUSH; NOSE LEFT; NOSE RIGHT; NOSE STRAIGHT; FACING NORTH; FACING SOUTH; FACING EAST; FACING WEST**
+ - **Runway**: Departure runway designation
+ - **Taxi Route**: Write notes as coming from the controller.
+
