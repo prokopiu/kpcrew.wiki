@@ -11,6 +11,7 @@ Each aircraft module will implement a standardized set of commands that will per
 
 | XP11 Command | Command Description | Remarks |
 | :-- | :-- | :-- |
+| Lights | | |
 | kp/xsp/lights/beacon_switch_on	 | Beacon Lights On			 | All anti-collision lights | 
 | kp/xsp/lights/beacon_switch_off	 | Beacon Lights Off		 |  | 
 | kp/xsp/lights/beacon_switch_tgl	 | Beacon Lights Toggle		 |  | 
@@ -44,6 +45,47 @@ Each aircraft module will implement a standardized set of commands that will per
 | kp/xsp/lights/dome_switch_on		 | Cockpit Lights On		 | All cockpit lights | 
 | kp/xsp/lights/dome_switch_off		 | Cockpit Lights Off		 |  | 
 | kp/xsp/lights/dome_switch_tgl		 | Cockpit Lights Toggle	 |  | 
+| General Systems |
+| kp/xsp/systems/parking_brake_on	 | Parking Brake On			 |  | 
+| kp/xsp/systems/parking_brake_off	 | Parking Brake Off		 |  | 
+| kp/xsp/systems/parking_brake_tgl	 | Parking Brake Toggle		 |  | 
+| kp/xsp/systems/gears_up			 | Gears Up					 |  | 
+| kp/xsp/systems/gears_down			 | Gears Down				 |  | 
+| kp/xsp/systems/gears_off			 | Gears OFF				 | If applicable | 
+| kp/xsp/systems/all_alt_std		 | ALTS STD/QNH toggle		 |  | 
+| kp/xsp/systems/baro_mode_tgl		 | Baro inch/mb toggle		 | If applicable | 
+| kp/xsp/systems/all_baro_down		 | All baro down			 |  | 
+| kp/xsp/systems/all_baro_up		 | All baro up				 |  | 
+| Flight Controls | | |
+| kp/xsp/controls/flaps_up			  | Flaps 1 Up				 |  | 
+| kp/xsp/controls/flaps_down		  | Flaps 1 Down			 |  | 
+| kp/xsp/controls/pitch_trim_up		  | Pitch Trim Up			 |  | 
+| kp/xsp/controls/pitch_trim_down	  | Pitch Trim Down			 |  | 
+| kp/xsp/controls/rudder_trim_left	  | Rudder Trim Left		 |  | 
+| kp/xsp/controls/rudder_trim_right	  | Rudder Trim Right		 |  | 
+| kp/xsp/controls/rudder_trim_center  | Rudder Trim Center		 |  | 
+| kp/xsp/controls/aileron_trim_left	  | Aileron Trim Left		 |  | 
+| kp/xsp/controls/aileron_trim_right  | Aileron Trim Right		 |  | 
+| kp/xsp/controls/aileron_trim_center | Aileron Trim Center		 |  | 
+| Engines | | |
+| kp/xsp/engines/reverse_on			 | Reverse Thrust Toggle	 |  | 
+| kp/xsp/engines/reverse_off		 | Reverse Thrust Toggle	 |  | 
+| kp/xsp/engines/reverse_tgl		 | Reverse Thrust Toggle	 |  | 
+| A/P MCP functions | | |
+| kp/xsp/autopilot/both_fd_tgl		 | All FDs Toggle			 |  | 
+| kp/xsp/autopilot/bc_tgl			 | Toggle Reverse Appr		 |  | 
+| kp/xsp/autopilot/ap_tgl			 | Toggle A/P 1				 |  | 
+| kp/xsp/autopilot/alt_tgl			 | Toggle Altitude Hold		 |  | 
+| kp/xsp/autopilot/hdg_tgl			 | Toggle Heading Select	 |  | 
+| kp/xsp/autopilot/nav_tgl			 | Toggle Nav Mode			 |  | 
+| kp/xsp/autopilot/app_tgl			 | Toggle Approach			 |  | 
+| kp/xsp/autopilot/vs_tgl			 | Toggle Vertical Speed	 |  | 
+| kp/xsp/autopilot/ias_tgl			 | Toggle IAS/Speed mode	 |  | 
+| kp/xsp/autopilot/toga_press		 | Press Left TOGA			 |  | 
+| kp/xsp/autopilot/at_tgl			 | Toggle A/T				 |  | 
+| kp/xsp/autopilot/at_arm			 | Arm A/T					 |  | 
+| kp/xsp/autopilot/at_off			 | A/T OFF					 |  | 
+
 
 ## Honeycomb Alpha & Bravo Integration
 All modules also integrate with the Honeycomb yoke and throttle unit.
