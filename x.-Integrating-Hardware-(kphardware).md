@@ -85,8 +85,47 @@ Each aircraft module will implement a standardized set of commands that will per
 | kp/xsp/autopilot/at_tgl			 | Toggle A/T				 |  | 
 | kp/xsp/autopilot/at_arm			 | Arm A/T					 |  | 
 | kp/xsp/autopilot/at_off			 | A/T OFF					 |  | 
-
-
+| kp/xsp/autopilot/n1_tgl			 | Toggle N1				 | N1 Boeing |
+| kp/xsp/autopilot/lvlchg_tgl		 | Toggle Level Change		 | LVL CHG Boeing |
+| kp/xsp/autopilot/vnav_tgl			 | Toggle VNAV				 | LNAV VNAV Boeing |
+| kp/xsp/autopilot/lnav_tgl			 | Toggle LNAV				 | | 
+| kp/xsp/autopilot/crs1_dn			 | CRS 1 decrease			 | | 
+| kp/xsp/autopilot/crs1_up			 | CRS 1 increase			 | | 
+| kp/xsp/autopilot/crs2_dn			 | CRS 2 decrease			 | | 
+| kp/xsp/autopilot/crs2_up			 | CRS 2 increase			 | | 
+| kp/xsp/autopilot/spd_dn			 | Speed decrease			 | | 
+| kp/xsp/autopilot/spd_up			 | Speed increase			 | | 
+| kp/xsp/autopilot/hdg_dn			 | Heading decrease		 | | 
+| kp/xsp/autopilot/hdg_up			 | Heading increase		 | | 
+| kp/xsp/autopilot/alt_dn			 | Altitude decrease		 | | 
+| kp/xsp/autopilot/alt_up			 | Altitude increase		 | | 
+| kp/xsp/autopilot/vsp_dn			 | Vertical Speed decrease	 | | 
+| kp/xsp/autopilot/vsp_up			 | Vertical Speed increase	 | | 
+| EFIS all captain side | | |
+| kp/xsp/efis/map_zoom_dn			 | EFIS Map Zoom In			 | |
+| kp/xsp/efis/map_zoom_up			 | EFIS Map Zoom Out		 | |
+| kp/xsp/efis/map_mode_dn			 | EFIS Map Mode Left		 | |
+| kp/xsp/efis/map_mode_up			 | EFIS Map Mode Right		 | |
+| kp/xsp/efis/ctr_toggle			 | EFIS CTR Toggle			 | CTR Boeing |
+| kp/xsp/efis/tfc_toggle			 | EFIS TFC Toggle			 | |
+| kp/xsp/efis/wxr_toggle			 | EFIS Weather Toggle		 | |
+| kp/xsp/efis/sta_toggle			 | EFIS STA Toggle			 | STA Boeing / VOR DFLT |
+| kp/xsp/efis/wpt_toggle			 | EFIS WPT Toggle			 | WPT / FIX |
+| kp/xsp/efis/apt_toggle			 | EFIS Airport Toggle		 | |
+| kp/xsp/efis/dat_toggle			 | EFIS DATA Toggle			 | DATA Boeing |
+| kp/xsp/efis/pos_toggle			 | EFIS POS Toggle			 | POS Boeing / NAV DFLT |
+| kp/xsp/efis/ter_toggle			 | EFIS Terrain Toggle		 | |
+| kp/xsp/efis/fpv_toggle			 | EFIS FPV Toggle			 | FPV Boeing |
+| kp/xsp/efis/mtr_toggle			 | EFIS FPV Toggle			 | MTRS Boeing |
+| kp/xsp/efis/mins_type_dn			 | EFIS Mins Type Knob Left	 | MINS type Boeing RADIO/BARO |
+| kp/xsp/efis/mins_type_up			 | EFIS Mins Type Knob Right | |
+| kp/xsp/efis/mins_toggle			 | EFIS Minimums Reset		 | MINS RESET/ON OFF Boeing |
+| kp/xsp/efis/mins_dn				 | EFIS Minimums Down		 | MINS SET or DH/DA |
+| kp/xsp/efis/mins_up				 | EFIS Minimums Up			 | |
+| kp/xsp/efis/voradf_1_dn			 | EFIS VORADF1 Down/Left	 | VOR/ADF 1 |
+| kp/xsp/efis/voradf_1_up			 | EFIS VORADF1 Up/Right	 | |
+| kp/xsp/efis/voradf_2_dn			 | EFIS VORADF2 Down/Left	 | VOR/ADF 2 |
+| kp/xsp/efis/voradf_2_up			 | EFIS VORADF2 Up/Right	 | |
 ## Honeycomb Alpha & Bravo Integration
 All modules also integrate with the Honeycomb yoke and throttle unit.
 There are some special commands for the Honeycomb integration:
