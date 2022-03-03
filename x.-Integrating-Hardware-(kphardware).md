@@ -132,50 +132,42 @@ There are some special commands for the Honeycomb integration:
 
 | XP11 Command | Command Description | Remarks |
 | :-- | :-- | :-- 
-| kp/xsp/lights/beacon_switch_on	 | Beacon Lights On			 | All anti-collision lights | 
-| kp/xsp/lights/beacon_switch_off	 | Beacon Lights Off		 |  | 
-| kp/xsp/lights/beacon_switch_tgl	 | Beacon Lights Toggle		 |  | 
-| kp/xsp/lights/position_switch_on	 | Position Lights On		 |  | 
-| kp/xsp/lights/position_switch_off	 | Position Lights Off		 |  | 
-| kp/xsp/lights/position_switch_tgl	 | Position Lights Toggle	 |  | 
-| kp/xsp/lights/strobe_switch_on	 | Strobe Lights On			 |  | 
-| kp/xsp/lights/strobe_switch_off	 | Strobe Lights Off		 |  | 
-| kp/xsp/lights/strobe_switch_tgl	 | Strobe Lights Toggle		 |  | 
-| kp/xsp/lights/taxi_switch_on		 | Taxi Lights On			 |  | 
-| kp/xsp/lights/taxi_switch_off		 | Taxi Lights Off			 |  | 
-| kp/xsp/lights/taxi_switch_tgl		 | Taxi Lights Toggle		 |  | 
-| kp/xsp/lights/landing_switch_on	 | Landing Lights On		 | All landing lights | 
-| kp/xsp/lights/landing_switch_off	 | Landing Lights Off		 |  | 
-| kp/xsp/lights/landing_switch_tgl	 | Landing Lights Toggle	 |  | 
-| kp/xsp/lights/wing_switch_on		 | Wing Lights On			 |  | 
-| kp/xsp/lights/wing_switch_off		 | Wing Lights Off			 |  | 
-| kp/xsp/lights/wing_switch_tgl		 | Wing Lights Toggle		 |  | 
-| kp/xsp/lights/wheel_switch_on		 | Wheel Lights On			 |  | 
-| kp/xsp/lights/wheel_switch_off	 | Wheel Lights Off			 |  | 
-| kp/xsp/lights/wheel_switch_tgl	 | Wheel Lights Toggle		 |  | 
-| kp/xsp/lights/logo_switch_on		 | Logo Lights On			 |  | 
-| kp/xsp/lights/logo_switch_off		 | Logo Lights Off			 |  | 
-| kp/xsp/lights/logo_switch_tgl		 | Logo Lights Toggle		 |  | 
-| kp/xsp/lights/rwyto_switch_on		 | Runway Lights On			 | All Runway Turnoff lights | 
-| kp/xsp/lights/rwyto_switch_off	 | Runway Lights Off		 |  | 
-| kp/xsp/lights/rwyto_switch_tgl	 | Runway Lights Toggle		 |  | 
-| kp/xsp/lights/instruments_on		 | Instrument Lights On		 | All instrument lights | 
-| kp/xsp/lights/instruments_off		 | Instrument Lights Off	 |  | 
-| kp/xsp/lights/instruments_tgl		 | Instrument Lights Toggle	 |  | 
-| kp/xsp/lights/dome_switch_on		 | Cockpit Lights On		 | All cockpit lights | 
-| kp/xsp/lights/dome_switch_off		 | Cockpit Lights Off		 |  | 
-| kp/xsp/lights/dome_switch_tgl		 | Cockpit Lights Toggle	 |  | 
-| General Systems | | |
-| kp/xsp/systems/parking_brake_on	 | Parking Brake On			 |  | 
-| kp/xsp/systems/parking_brake_off	 | Parking Brake Off		 |  | 
-| kp/xsp/systems/parking_brake_tgl	 | Parking Brake Toggle		 |  | 
-| kp/xsp/systems/gears_up			 | Gears Up					 |  | 
-| kp/xsp/systems/gears_down			 | Gears Down				 |  | 
-| kp/xsp/systems/gears_off			 | Gears OFF				 | If applicable | 
-| kp/xsp/systems/all_alt_std		 | ALTS STD/QNH toggle		 |  | 
-| kp/xsp/systems/baro_mode_tgl		 | Baro inch/mb toggle		 | If applicable | 
-| kp/xsp/systems/all_baro_down		 | All baro down			 |  | 
-| kp/xsp/systems/all_baro_up		 | All baro up				 |  | 
+| Honeycomb Alpha | | |
+| kp/xsp/alpha/ALT_on				 | Alpha ALT On		| |
+| kp/xsp/alpha/ALT_off				 | Alpha ALT Off	| |
+| kp/xsp/alpha/BAT_on				 | Alpha BAT On		| |
+| kp/xsp/alpha/BAT_off				 | Alpha BAT Off	| |
+| kp/xsp/alpha/AVIONICS_BUS1_on		 | Alpha AVIONICS BUS1 On	| |
+| kp/xsp/alpha/AVIONICS_BUS1_off	 | Alpha AVIONICS BUS1 Off	| |
+| kp/xsp/alpha/AVIONICS_BUS2_on		 | Alpha AVIONICS BUS2 On	| |
+| kp/xsp/alpha/AVIONICS_BUS2_off	 | Alpha AVIONICS BUS2 Off	| |
+| kp/xsp/alpha/BCN_on				 | Alpha BCN On		 | |
+| kp/xsp/alpha/BCN_off				 | Alpha BCN Off	 | |
+| kp/xsp/alpha/LAND_on				 | Alpha LAND on	 | |
+| kp/xsp/alpha/LAND_off				 | Alpha LAND off	 | |
+| kp/xsp/alpha/TAXI_on				 | Alpha TAXI On	 | |
+| kp/xsp/alpha/TAXI_off				 | Alpha TAXI Off	 | |
+| kp/xsp/alpha/NAV_on				 | Alpha NAV On		 | |
+| kp/xsp/alpha/NAV_off				 | Alpha NAV Off	 | |
+| kp/xsp/alpha/STROBE_on			 | Alpha STROBE On	 | |
+| kp/xsp/alpha/STROBE_off			 | Alpha STROBE Off	 | |
+| kp/xsp/alpha/MAGNETO_OFF			 | Alpha MAGNETO OFF | |
+| kp/xsp/alpha/MAGNETO_R			 | Alpha MAGNETO R	 | |
+| kp/xsp/alpha/MAGNETO_L			 | Alpha MAGNETO L	 | |
+| kp/xsp/alpha/MAGNETO_BOTH			 | Alpha MAGNETO BOTH | |
+| kp/xsp/alpha/MAGNETO_START		 | Alpha MAGNETO START	 | |
+| kp/xsp/alpha/white_left			 | Alpha WHITE Left		 | |
+| kp/xsp/alpha/white_right			 | Alpha WHIRE Right	 | |
+| kp/xsp/alpha/AP_DISC				 | Alpha Autopilot Disc	 | |
+| kp/xsp/alpha/PTT					 | Alpha PTT			 | |
+| kp/xsp/alpha/LEFT_ROCK_forward	 | Alpha Left Rocker forward	| |
+| kp/xsp/alpha/LEFT_ROCK_backward	 | Alpha Left Rocker backward	| |
+| kp/xsp/alpha/RIGHT_ROCK_forward	 | Alpha Right Rocker forward	| |
+| kp/xsp/alpha/RIGHT_ROCK_backward	 | Alpha Right Rocker backward	| |
+| kp/xsp/alpha/UPPER_ROCK_left		 | Alpha Upper Rocker Left		| |
+| kp/xsp/alpha/UPPER_ROCK_right		 | Alpha Upper Rocker Right		| |
+| kp/xsp/alpha/LOWER_ROCK_left		 | Alpha Lower Rocker Left		| |
+| kp/xsp/alpha/LOWER_ROCK_right		 | Alpha Lower Rocker Right		| |
 
 Each aircraft module implements a function that will light the annunciators and other lights on the Bravo Throttle unit. The exact assignments of the lights depends on the respective aircraft addon.
 
