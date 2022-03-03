@@ -168,6 +168,37 @@ There are some special commands for the Honeycomb integration:
 | kp/xsp/alpha/UPPER_ROCK_right		 | Alpha Upper Rocker Right		| |
 | kp/xsp/alpha/LOWER_ROCK_left		 | Alpha Lower Rocker Left		| |
 | kp/xsp/alpha/LOWER_ROCK_right		 | Alpha Lower Rocker Right		| |
+| Honeycomb Bravo Throttle | | |
+| kp/xsp/bravo/mode_alt		 | Bravo AP Mode ALT		 | mode rotary ALT-VS-HDG-CRS-IAS |
+| kp/xsp/bravo/mode_vs		 | Bravo AP Mode VS			 | |
+| kp/xsp/bravo/mode_hdg		 | Bravo AP Mode HDG		 | |
+| kp/xsp/bravo/mode_crs		 | Bravo AP Mode CRS		 | |
+| kp/xsp/bravo/mode_ias		 | Bravo AP Mode IAS		 | |
+| kp/xsp/bravo/knob_up		 | Bravo AP Knob Up			 | DECR-INCR Rotary |
+| kp/xsp/bravo/knob_dn		 | Bravo AP Knob Down		 | |
+| kp/xsp/bravo/button_hdg	 | Bravo HDG Button			 | AP MODE switches |
+| kp/xsp/bravo/button_nav	 | Bravo NAV Button			 | |
+| kp/xsp/bravo/button_apr	 | Bravo APR Button			 | |
+| kp/xsp/bravo/button_rev	 | Bravo REV Button			 | |
+| kp/xsp/bravo/button_alt	 | Bravo ALT Button			 | |
+| kp/xsp/bravo/button_vsp	 | Bravo VSP Button			 | |
+| kp/xsp/bravo/button_ias	 | Bravo IAS Button			 | |
+| kp/xsp/bravo/button_ap"	 | Bravo Autopilot Button	 | larger AUTO PILOT switch |
+| kp/xsp/bravo/toga_press	 | Bravo Press Left TOGA	 | |
+| kp/xsp/bravo/switch1_on	 | Bravo Switch 1 On		 | prepare for other switches not functioning yet |
+| kp/xsp/bravo/switch2_on	 | Bravo Switch 2 On		 | |
+| kp/xsp/bravo/switch3_on	 | Bravo Switch 3 On		 | |
+| kp/xsp/bravo/switch4_on	 | Bravo Switch 4 On		 | |
+| kp/xsp/bravo/switch5_on	 | Bravo Switch 5 On		 | |
+| kp/xsp/bravo/switch6_on	 | Bravo Switch 6 On		 | |
+| kp/xsp/bravo/switch7_on	 | Bravo Switch 7 On		 | |
+| kp/xsp/bravo/switch1_off	 | Bravo Switch 1 Off		 | |
+| kp/xsp/bravo/switch2_off	 | Bravo Switch 2 Off		 | |
+| kp/xsp/bravo/switch3_off	 | Bravo Switch 3 Off		 | |
+| kp/xsp/bravo/switch4_off	 | Bravo Switch 4 Off		 | |
+| kp/xsp/bravo/switch5_off	 | Bravo Switch 5 Off		 | |
+| kp/xsp/bravo/switch6_off	 | Bravo Switch 6 Off		 | |
+| kp/xsp/bravo/switch7_off	 | Bravo Switch 7 Off		 | |
 
 Each aircraft module implements a function that will light the annunciators and other lights on the Bravo Throttle unit. The exact assignments of the lights depends on the respective aircraft addon.
 
